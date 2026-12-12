@@ -94,6 +94,7 @@
 - [Mozilla Monitor](https://monitor.mozilla.org/) - Breach alerts for your own email addresses.
 - [Google Admin Toolbox Messageheader](https://toolbox.googleapps.com/apps/messageheader/) - Parse email headers to trace delivery path and authentication results.
 - [MXToolbox](https://mxtoolbox.com/) - MX, SPF, DMARC and blacklist checks for mail infrastructure.
+- [FairValid](https://fairvalid.com) - Validate supplied email addresses in authorized data-quality workflows; commercial service with an account and limited monthly free credits.
 - [Hunter](https://hunter.io/) - Find the email address format used by an organisation.
 
 ## Domain, IP & Infrastructure
