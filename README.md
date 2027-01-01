@@ -175,6 +175,7 @@
 - [OpenSanctions](https://www.opensanctions.org/) - Consolidated sanctions lists and politically exposed persons data.
 - [ICIJ Offshore Leaks Database](https://offshoreleaks.icij.org/) - Offshore entities published from ICIJ investigations.
 - [OCCRP Aleph](https://aleph.occrp.org/) - Investigative data platform with public records and leaks for journalists.
+- [CMS Open Payments](https://openpaymentsdata.cms.gov/) - Free US government database of payments from drug and medical device companies to physicians and teaching hospitals, with an optional paid filtered export from Public Data Desk's [CMS Open Payments Scraper](https://apify.com/alaska-offgrid/cms-open-payments-scraper).
 
 ## Documents & Metadata
 
